@@ -1,0 +1,9 @@
+C:\Users\Brayd\source\repos\Assignment3\Assignment3\bin\Debug\net10.0-windows\
+Alice
+Betty
+Cathy
+Dawn
+Eve
+Francis
+Gail
+Hellen
